@@ -1,0 +1,16 @@
+{
+  "name": "pre-install-check",
+  "owner": {
+    "name": "emanuelarias9"
+  },
+  "metadata": {
+    "description": "Skill para revisar repositorios de GitHub antes de instalarlos."
+  },
+  "plugins": [
+    {
+      "name": "pre-install-check",
+      "source": "./",
+      "description": "Revisa un repositorio de GitHub antes de instalarlo: qué hace, requisitos, seguridad y utilidad para tu proyecto."
+    }
+  ]
+}
