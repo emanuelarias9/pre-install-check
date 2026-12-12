@@ -40,3 +40,7 @@ Pásale a Claude el link de un repo y pregunta, por ejemplo:
 - `/pre-install-check https://github.com/owner/repo`
 
 Funciona mejor en Windows con PowerShell (es donde se probó) y con `git` instalado.
+
+## Licencia
+
+[MIT](LICENSE)
