@@ -1,6 +1,6 @@
 {
   "name": "pre-install-check",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Revisa un repositorio de GitHub SIN instalarlo (skill, plugin de Claude Code, servidor MCP, CLI, librería o app): qué hace, qué requisitos no cumple tu equipo, si está limpio de seguridad y si le sirve a tu proyecto; al final pregunta si instalarlo global o local.",
   "author": {
     "name": "emanuelarias9"

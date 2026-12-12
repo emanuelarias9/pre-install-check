@@ -1,6 +1,6 @@
 ---
 name: "pre-install-check"
-description: "Revisa un repositorio de GitHub SIN instalarlo (skill, plugin de Claude Code, servidor MCP, CLI, librería o app): qué hace, qué requisitos de instalación no cumple el equipo (programas que faltan o versiones fuera del rango mínimo/máximo), si está limpio de seguridad y si es útil para el proyecto actual; al final pregunta si instalarlo global o local. Usar solo cuando el usuario pasa un link de GitHub y pregunta si instalarlo, si es seguro o si le sirve: \"revisa este repo\", \"¿instalo esta skill?\", \"¿este MCP es seguro?\", \"¿me sirve esto?\", \"¿qué necesito para instalar esto?\", o /pre-install-check seguido del link. Sin link, no usar."
+description: "Revisa un repositorio de GitHub SIN instalarlo (skill, plugin de Claude Code, servidor MCP, CLI, librería o app): qué hace, qué requisitos de instalación no cumple el equipo (programas que faltan o versiones fuera del rango mínimo/máximo), si está limpio de seguridad y si es útil para el proyecto actual; al final pregunta si instalarlo global o local. Usar solo cuando el usuario pasa un link de GitHub y pregunta si instalarlo, si es seguro o si le sirve: \"revisa este repo\", \"¿instalo esta skill?\", \"¿este MCP es seguro?\", \"¿me sirve esto?\", \"¿qué necesito para instalar esto?\" (o en inglés: \"review this repo\", \"should I install this skill?\", \"is this MCP safe?\", \"is this useful for me?\", \"what do I need to install this?\"), o /pre-install-check seguido del link. Sin link, no usar."
 ---
 
 # Revisar repositorio antes de instalar
@@ -198,7 +198,10 @@ Mirar el directorio de trabajo (CLAUDE.md, README, stack: lenguaje, framework, v
 y decir en 1–2 frases si encaja y para qué serviría concretamente aquí, o por qué no.
 No inventar utilidad si no la hay.
 
-## 7. Informe (en español, corto)
+## 7. Informe (corto, en el idioma en que escribe el usuario)
+
+Usar el idioma del usuario en el informe y en la pregunta final, aunque estas
+instrucciones estén en español. Traducir también los títulos de las secciones.
 
 1. **Qué hace**: 2–3 frases.
 2. **Requisitos**: tabla `Requisito | Lo que tienes | Estado (✅/❌/⚠️)`, separada por
